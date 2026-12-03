@@ -68,7 +68,8 @@ He configurat una resposta automàtica a Gmail amb el missatge:
 Aquesta resposta serveix per avisar automàticament les persones que m'envien un correu quan no puc contestar.
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DE LA RESPOSTA AUTOMÀTICA -->
+<<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/f1fd1c5c-bd5e-4e1b-81fc-3844517622f1" />
+
 
 ## 4.4. Activació d'IMAP
 
@@ -80,7 +81,8 @@ He comprovat si l'opció IMAP està activada a la configuració de Gmail.
 <!-- ESCRIURE SI ESTÀ ACTIVAT O SI ESTÀ CONTROLAT PER L'ADMINISTRADOR -->
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA D'IMAP -->
+<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/d06c5301-ce54-46f6-93b6-19b1afb33050" />
+
 
 # 5. Comprovació del correu electrònic
 
