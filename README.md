@@ -96,7 +96,10 @@ He fet una prova enviant un correu electrònic des del meu compte a un altre com
 | Rebre la resposta | Pendent de comprovar |
 
 **Captures de pantalla:**  
-<!-- AFEGIR CAPTURES DELS CORREUS ENVIATS I REBUTS -->
+Enviar un correu <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/f3996053-5968-4285-8323-ac5dca93eaff" />
+Rebre el correu <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/620d1aea-b2b7-4a32-9e68-a617aabcddec" />
+Respondre el correu <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/9c286a22-293f-4729-aa9c-7391942b6e0c" />
+Rebre la resposta <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/17ae21ad-ba1e-4901-94f3-942bb78cea9a" />
 
 # 6. SPF, DKIM i DMARC
 
@@ -117,7 +120,7 @@ He revisat els resultats de les comprovacions a l'opció «Mostrar original» de
 | DMARC | Pendent de comprovar |
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DE MOSTRAR ORIGINAL -->
+<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/5d80dcb7-f369-42de-bb1e-4be70b55904d" />
 
 # 7. Organització del viatge
 
@@ -143,7 +146,6 @@ He utilitzat Google Maps per organitzar els desplaçaments i consultar les dist�
 https://maps.app.goo.gl/fRMgEUANT5H1NE9u9
 **Captura de pantalla:**  <img width="1851" height="1008" alt="image" src="https://github.com/user-attachments/assets/5eb0a95e-db81-4331-9551-ddf3bfcac90b" />
 
-<!-- AFEGIR CAPTURA DE LA RUTA -->
 
 # 8. Pressupost del viatge
 
