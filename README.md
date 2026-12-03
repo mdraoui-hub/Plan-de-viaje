@@ -139,7 +139,8 @@ He utilitzat Google Maps per organitzar els desplaçaments i consultar les dist�
 
 **Enllaç de Google Maps:**  
 https://maps.app.goo.gl/fRMgEUANT5H1NE9u9
-**Captura de pantalla:**  
+**Captura de pantalla:**  <img width="1851" height="1008" alt="image" src="https://github.com/user-attachments/assets/5eb0a95e-db81-4331-9551-ddf3bfcac90b" />
+
 <!-- AFEGIR CAPTURA DE LA RUTA -->
 
 # 8. Pressupost del viatge
