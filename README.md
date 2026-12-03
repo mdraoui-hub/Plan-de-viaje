@@ -57,7 +57,7 @@ Els filtres serveixen per organitzar automàticament els correus electrònics.
 | 5 | Cinquè criteri de l'activitat | Configurar l'acció que demana el professor. |
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DELS FILTRES -->
+<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/ead262e4-7d9d-487c-8935-4477b2d95b7e" />
 
 ## 4.3. Resposta automàtica
 
