@@ -42,8 +42,8 @@ Aquests són els paràmetres habituals dels servidors de Gmail.
 He creat una etiqueta anomenada **institut** i li he posat el color verd per organitzar els correus del centre.
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DE L'ETIQUETA -->
-
+<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/6dfdf538-0b85-49d1-83c2-6f4a7c6febbf" />
+Aqui he tingut un problema i ho he tornat a fer i en exemples esta el del meu company William
 ## 4.2. Filtres
 
 Els filtres serveixen per organitzar automàticament els correus electrònics.
@@ -186,7 +186,7 @@ He revisat els permisos de Google Sheets per compartir el pressupost amb el prof
 He escollit compartir el document amb persones concretes perquè és més privat i segur.
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DELS PERMISOS -->
+<img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/ef2bba9b-d39a-4edc-9af5-89dbe7165a86" />
 
 # 10. Calendari de Google
 
