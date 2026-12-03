@@ -270,8 +270,8 @@ Serveix per protegir el compte encara que algú conegui la contrasenya.
 | 1 | Crear l'etiqueta institut. | Fet |
 | 2 | Posar color verd a l'etiqueta. | Fet |
 | 3 | Comprovar el filtre puig. | Fet |
-| 4 | Comprovar el filtre publicitat. | A mitjes |
-| 5 | Comprovar els filtres dels professors. | Pendent |
+| 4 | Comprovar el filtre publicitat. | Fet |
+| 5 | Comprovar els filtres dels professors. | Fet |
 | 6 | Activar la resposta automàtica. | Fet |
 | 7 | Comprovar IMAP. | Fet |
 | 8 | Enviar un correu de prova. | Fet |
