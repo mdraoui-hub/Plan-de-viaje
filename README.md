@@ -170,8 +170,7 @@ A Google Sheets he utilitzat fórmules per calcular les despeses.
 
 **Enllaç de Google Sheets:**  
 https://docs.google.com/spreadsheets/d/1Wt6Ysp19ObgkQrSYDcHOs8NunhXDc3TmKjBdPLtJDyQ/edit?usp=sharing
-**Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DEL PRESSUPOST -->
+**Captura de pantalla:**  <img width="1851" height="902" alt="image" src="https://github.com/user-attachments/assets/d4e6fe01-471d-49da-83c5-10992e7fa3b4" />
 
 # 9. Compartir el pressupost
 
