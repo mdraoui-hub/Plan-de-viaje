@@ -220,10 +220,10 @@ Aquest calendari serveix per organitzar les activitats de cada dia del viatge.
 | Recordatori | Envia un avís abans que comenci una activitat. |
 
 **Enllaç de Google Calendar:**  
-<!-- AFEGIR AQUÍ L'ENLLAÇ DEL CALENDARI -->
-
+https://calendar.google.com/calendar/u/0?cid=Y19lYTk5MTUzZjA3MTQ0NDBiYWZiMDE4MmE5MWQ0MjZmNjgzMTFhMDY4ZGFiZmNkZjk0MWM3ZTVkZjYxMmRlYWFlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DEL CALENDARI -->
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7594eb1-dcca-476b-80a5-eb65f3a2b939" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8d03326-39df-4621-b639-e3955258322a" />
 
 # 11. Llista de tasques
 
