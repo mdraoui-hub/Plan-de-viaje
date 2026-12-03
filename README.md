@@ -90,10 +90,10 @@ He fet una prova enviant un correu electrònic des del meu compte a un altre com
 
 | Prova | Resultat |
 |---|---|
-| Enviar un correu | Pendent de comprovar |
-| Rebre el correu | Pendent de comprovar |
-| Respondre el correu | Pendent de comprovar |
-| Rebre la resposta | Pendent de comprovar |
+| Enviar un correu | Fet |
+| Rebre el correu | Fet |
+| Respondre el correu | Fet |
+| Rebre la resposta | Fet |
 
 **Captures de pantalla:**  
 Enviar un correu <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/f3996053-5968-4285-8323-ac5dca93eaff" />
@@ -115,9 +115,9 @@ He revisat els resultats de les comprovacions a l'opció «Mostrar original» de
 
 | Comprovació | Resultat |
 |---|---|
-| SPF | Pendent de comprovar |
-| DKIM | Pendent de comprovar |
-| DMARC | Pendent de comprovar |
+| SPF | Correcte|
+| DKIM | Correcte |
+| DMARC | Correcte |
 
 **Captura de pantalla:**  
 <img width="1855" height="972" alt="image" src="https://github.com/user-attachments/assets/5d80dcb7-f369-42de-bb1e-4be70b55904d" />
@@ -267,27 +267,27 @@ Serveix per protegir el compte encara que algú conegui la contrasenya.
 
 | Núm. | Prova | Resultat |
 |---:|---|---|
-| 1 | Crear l'etiqueta institut. | Pendent |
-| 2 | Posar color verd a l'etiqueta. | Pendent |
-| 3 | Comprovar el filtre puig. | Pendent |
-| 4 | Comprovar el filtre publicitat. | Pendent |
+| 1 | Crear l'etiqueta institut. | Fet |
+| 2 | Posar color verd a l'etiqueta. | Fet |
+| 3 | Comprovar el filtre puig. | Fet |
+| 4 | Comprovar el filtre publicitat. | A mitjes |
 | 5 | Comprovar els filtres dels professors. | Pendent |
-| 6 | Activar la resposta automàtica. | Pendent |
-| 7 | Comprovar IMAP. | Pendent |
-| 8 | Enviar un correu de prova. | Pendent |
-| 9 | Rebre una resposta. | Pendent |
-| 10 | Revisar SPF, DKIM i DMARC. | Pendent |
+| 6 | Activar la resposta automàtica. | Fet |
+| 7 | Comprovar IMAP. | Fet |
+| 8 | Enviar un correu de prova. | Fet |
+| 9 | Rebre una resposta. | Fet |
+| 10 | Revisar SPF, DKIM i DMARC. | Fet |
 
 # 15. Proves de Google Calendar
 
 | Núm. | Prova | Resultat |
 |---:|---|---|
-| 1 | Crear el calendari amb el nom correcte. | Pendent |
-| 2 | Configurar la data d'inici i final. | Pendent |
-| 3 | Crear un esdeveniment per cada dia. | Pendent |
-| 4 | Afegir els llocs i les activitats. | Pendent |
-| 5 | Crear un esdeveniment repetit. | Pendent |
-| 6 | Posar una data final a la repetició. | Pendent |
+| 1 | Crear el calendari amb el nom correcte. | Fet |
+| 2 | Configurar la data d'inici i final. | Fet |
+| 3 | Crear un esdeveniment per cada dia. | Fet |
+| 4 | Afegir els llocs i les activitats. | Fet |
+| 5 | Crear un esdeveniment repetit. | Fet |
+| 6 | Posar una data final a la repetició. | Fet |
 | 7 | Convidar un company. | Pendent |
 | 8 | Comprovar la resposta a la invitació. | Pendent |
 | 9 | Afegir un recordatori. | Pendent |
