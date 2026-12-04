@@ -289,10 +289,10 @@ Serveix per protegir el compte encara que algú conegui la contrasenya.
 | 4 | Afegir els llocs i les activitats. | Fet |
 | 5 | Crear un esdeveniment repetit. | Fet |
 | 6 | Posar una data final a la repetició. | Fet |
-| 7 | Convidar un company. | Pendent |
-| 8 | Comprovar la resposta a la invitació. | Pendent |
-| 9 | Afegir un recordatori. | Pendent |
-| 10 | Comprovar les tasques i els permisos. | Pendent |
+| 7 | Convidar un company. | Fet |
+| 8 | Comprovar la resposta a la invitació. | Fet |
+| 9 | Afegir un recordatori. | Fet |
+| 10 | Comprovar les tasques i els permisos. | Fet |
 
 # 16. Conclusió
 
