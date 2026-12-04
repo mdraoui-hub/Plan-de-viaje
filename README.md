@@ -222,8 +222,9 @@ Aquest calendari serveix per organitzar les activitats de cada dia del viatge.
 **Enllaç de Google Calendar:**  
 https://calendar.google.com/calendar/u/0?cid=Y19lYTk5MTUzZjA3MTQ0NDBiYWZiMDE4MmE5MWQ0MjZmNjgzMTFhMDY4ZGFiZmNkZjk0MWM3ZTVkZjYxMmRlYWFlQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 **Captura de pantalla:**  
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a7594eb1-dcca-476b-80a5-eb65f3a2b939" />
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c8d03326-39df-4621-b639-e3955258322a" />
+<img width="1853" height="990" alt="image" src="https://github.com/user-attachments/assets/2cc0c71d-1c1b-47f4-94d4-df61c8c648bd" />
+<img width="1853" height="990" alt="image" src="https://github.com/user-attachments/assets/2a904be7-2fd2-4229-b466-3599789270b1" />
+
 
 # 11. Llista de tasques
 
@@ -257,11 +258,11 @@ La verificació en dos passos és una mesura de seguretat que demana una segona 
 
 Serveix per protegir el compte encara que algú conegui la contrasenya.
 
-**Resultat:**  
-<!-- ESCRIURE SI ESTÀ ACTIVADA -->
+
 
 **Captura de pantalla:**  
-<!-- AFEGIR CAPTURA DE LA VERIFICACIÓ -->
+<img width="1853" height="908" alt="image" src="https://github.com/user-attachments/assets/01436faa-9aa2-485b-945d-8d7639b62f11" />
+
 
 # 14. Proves de Gmail
 
